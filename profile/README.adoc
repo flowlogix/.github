@@ -5,7 +5,9 @@ Documentation: https://docs.flowlogix.com[docs.flowlogix.com] · Website: https:
 
 == Get Started
 * link:https://start.flowlogix.com[JStarter]: no-boilerplate Java, Jakarta EE and Quarkus projects in under a minute
-* link:https://github.com/flowlogix/skills[Agent Skills]: your coding agent creates projects and maintains builds without generating boilerplate
+* link:https://docs.flowlogix.com/jstarter-cli[JStarter CLI]: the same projects from the command line: `brew install flowlogix/tap/jstarter` or `jbang app install jstarter@flowlogix`
+* link:https://github.com/flowlogix/skills[Agent Skills]: your coding agent creates projects and maintains builds without generating boilerplate,
+so it spends fewer tokens and makes fewer mistakes
 * link:https://docs.flowlogix.com/dev-mode[Dev Mode]: `./mvnw package server:dev` runs your Jakarta EE app on Payara or GlassFish and live-reloads the browser as you code
 
 == Our Open Source Repositories
@@ -18,6 +20,9 @@ Documentation: https://docs.flowlogix.com[docs.flowlogix.com] · Website: https:
 == Mirror-Immich
 Sync your Apple macOS Photos images to Immich with titles, descriptions, keywords and albums +
 link:https://github.com/flowlogix/mirror-immich[Mirror-Immich on GitHub]
+
+== Sponsor
+If Flow Logix saves you time, please link:https://github.com/sponsors/lprimak[sponsor it on GitHub].
 
 == Credentials
 link:https://www.credly.com/badges/56f64713-d104-4720-8afe-b7b5d083f47b[image:https://images.credly.com/images/cda2302b-7758-428e-a02b-62d1428481be/twitter_thumb_201604_blob[Security Slam 2026 CRA Readiness Badge,150]]
