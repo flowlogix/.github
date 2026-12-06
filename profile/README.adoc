@@ -6,10 +6,12 @@ Documentation: https://docs.flowlogix.com[docs.flowlogix.com] · Website: https:
 == Get Started
 * link:https://start.flowlogix.com[JStarter]: no-boilerplate Java, Jakarta EE and Quarkus projects in under a minute
 * link:https://github.com/flowlogix/skills[Agent Skills]: your coding agent creates projects and maintains builds without generating boilerplate
+* link:https://docs.flowlogix.com/dev-mode[Dev Mode]: `./mvnw package server:dev` runs your Jakarta EE app on Payara or GlassFish and live-reloads the browser as you code
 
 == Our Open Source Repositories
 * link:https://github.com/flowlogix/flowlogix[Flow Logix]: No-Boilerplate Jakarta EE
 * link:https://github.com/flowlogix/base-pom[Base POM]: No-Boilerplate Maven Builds
+* link:https://github.com/flowlogix/container-deploy-plugin[Container Deploy Plugin]: No-Boilerplate Dev Mode for Jakarta EE
 * link:https://github.com/flowlogix/depchain[Dependency Chains]: No-Boilerplate Dependencies
 * link:https://github.com/flowlogix/flowlogix-bom[Flow Logix BOM]: No-Boilerplate Dependency Versions
 
