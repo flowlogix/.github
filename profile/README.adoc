@@ -1,7 +1,6 @@
 = Flow Logix, Inc.
 
 *No-Boilerplate Java.* Flow Logix takes the build, test, data access and CRUD plumbing out of your code. +
-Open source Jakarta EE components by https://docs.flowlogix.com/about[Lenny Primak], Apache Shiro PMC Chair and maintainer of Arquillian Drone & Graphene. +
 Documentation: https://docs.flowlogix.com[docs.flowlogix.com] · Website: https://flowlogix.com[flowlogix.com]
 
 == Get Started
